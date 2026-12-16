@@ -173,13 +173,13 @@ about_me:
 <!--LATEST_ACTIVITY:START-->
 | Date | Repo | Commit | SHA |
 |:---|:---|:---|:---|
+| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add .vercelignore and exclude env files from git and Vercel uploads | [`e518bfc`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/e518bfc53dc82616490f4e580d45bd6050419aba) |
+| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Fix duplicate select dropdowns and add filter/sort spacing | [`ae84c4b`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/ae84c4bb05703f57f4b1dba98be45d8ad81853a6) |
 | `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add launch intro screen and refine order ID suffix sizing | [`33dfbaf`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/33dfbafc57322f21598f92788f1420dd88315093) |
 | `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add per-share manipulated amount offset and restaurant total parity | [`d8fa3ba`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/d8fa3baa885e422df6f3d153014287f92ff4cc98) |
 | `2026-12-14` | 🔧 [**cigres-voice-agent**](https://github.com/SahilParok/cigres-voice-agent) | Default dashboard read-only on and add pre-dial TRAI DND check | [`531605c`](https://github.com/SahilParok/cigres-voice-agent/commit/531605ca51314e4b1b78a9fce710575c2176eaad) |
-| `2026-12-13` | 🔧 [**cigres-voice-agent**](https://github.com/SahilParok/cigres-voice-agent) | Wait for saved opening turn in test_call_me_after_5 | [`9169ec8`](https://github.com/SahilParok/cigres-voice-agent/commit/9169ec81d73930e7c060692fa59e3d9507ff37a2) |
-| `2026-12-12` | 🔧 [**cigres-voice-agent**](https://github.com/SahilParok/cigres-voice-agent) | Auto-select Plivo, ask recording consent, read-only modes, email-firs... | [`038fbb2`](https://github.com/SahilParok/cigres-voice-agent/commit/038fbb2fc2e5c6370bfc8f6fd6fcaed382279357) |
 
-<sub>🔄 Auto-updated 2026-12-16 05:41 UTC via GitHub Actions.</sub>
+<sub>🔄 Auto-updated 2026-12-16 16:50 UTC via GitHub Actions.</sub>
 <!--LATEST_ACTIVITY:END-->
 
 <br/>
