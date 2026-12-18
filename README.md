@@ -173,13 +173,13 @@ about_me:
 <!--LATEST_ACTIVITY:START-->
 | Date | Repo | Commit | SHA |
 |:---|:---|:---|:---|
+| `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Refine PDF report layout, badge styling, and report data tests | [`2c0a4ed`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/2c0a4ed2e1ba17d4962d0d74546f43e10325a00a) |
+| `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add restaurant filter to rider leaderboard and refine hidden restaura... | [`4c62f32`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/4c62f32fdb2af2b068063f51aeba82392803663e) |
 | `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add .vercelignore and exclude env files from git and Vercel uploads | [`e518bfc`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/e518bfc53dc82616490f4e580d45bd6050419aba) |
 | `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Fix duplicate select dropdowns and add filter/sort spacing | [`ae84c4b`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/ae84c4bb05703f57f4b1dba98be45d8ad81853a6) |
 | `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add launch intro screen and refine order ID suffix sizing | [`33dfbaf`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/33dfbafc57322f21598f92788f1420dd88315093) |
-| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add per-share manipulated amount offset and restaurant total parity | [`d8fa3ba`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/d8fa3baa885e422df6f3d153014287f92ff4cc98) |
-| `2026-12-14` | 🔧 [**cigres-voice-agent**](https://github.com/SahilParok/cigres-voice-agent) | Default dashboard read-only on and add pre-dial TRAI DND check | [`531605c`](https://github.com/SahilParok/cigres-voice-agent/commit/531605ca51314e4b1b78a9fce710575c2176eaad) |
 
-<sub>🔄 Auto-updated 2026-12-17 21:52 UTC via GitHub Actions.</sub>
+<sub>🔄 Auto-updated 2026-12-18 04:31 UTC via GitHub Actions.</sub>
 <!--LATEST_ACTIVITY:END-->
 
 <br/>
