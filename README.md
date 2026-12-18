@@ -173,13 +173,13 @@ about_me:
 <!--LATEST_ACTIVITY:START-->
 | Date | Repo | Commit | SHA |
 |:---|:---|:---|:---|
+| `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add ETag sync, indexed queries, SSRF guard, rate limits, and cache he... | [`cdc9c12`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/cdc9c12fe58ffc800200674f74f9cf776a86cea5) |
+| `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add delivery boy share portals, rider leaderboard, and hidden restaur... | [`53ff554`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/53ff554836d8b8a85ef0d0a9ba0e8fd5c26925c2) |
+| `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add PDF report export with FormePDF, layout modes, and portal isolation | [`2257f8f`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/2257f8f462c7842f914da05c8b4c366a8540dc09) |
 | `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Refine PDF report layout, badge styling, and report data tests | [`2c0a4ed`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/2c0a4ed2e1ba17d4962d0d74546f43e10325a00a) |
 | `2026-12-17` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add restaurant filter to rider leaderboard and refine hidden restaura... | [`4c62f32`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/4c62f32fdb2af2b068063f51aeba82392803663e) |
-| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add .vercelignore and exclude env files from git and Vercel uploads | [`e518bfc`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/e518bfc53dc82616490f4e580d45bd6050419aba) |
-| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Fix duplicate select dropdowns and add filter/sort spacing | [`ae84c4b`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/ae84c4bb05703f57f4b1dba98be45d8ad81853a6) |
-| `2026-12-15` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add launch intro screen and refine order ID suffix sizing | [`33dfbaf`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/33dfbafc57322f21598f92788f1420dd88315093) |
 
-<sub>🔄 Auto-updated 2026-12-18 04:31 UTC via GitHub Actions.</sub>
+<sub>🔄 Auto-updated 2026-12-18 12:12 UTC via GitHub Actions.</sub>
 <!--LATEST_ACTIVITY:END-->
 
 <br/>
