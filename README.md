@@ -173,13 +173,13 @@ about_me:
 <!--LATEST_ACTIVITY:START-->
 | Date | Repo | Commit | SHA |
 |:---|:---|:---|:---|
+| `2026-12-20` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add adaptive ETag live auto-sync for Admin and Restaurant dashboards | [`fab3d42`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/fab3d429052b039365b90baa6409ef4bf9aee367) |
 | `2026-12-20` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add toggleable Source column to orders table and Settings | [`369e2dc`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/369e2dc301d39fac775e7b8d2423297907c31158) |
 | `2026-12-20` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Enforce WEBHOOK_ENCRYPTION_KEY, add webhook CORS, and improve diagnos... | [`b5ecb73`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/b5ecb739b29f2c85feeee7b65cdac7a9e733749f) |
 | `2026-12-19` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Add default order charge settings for manual and webhook sources | [`03a9a73`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/03a9a739a87f10839053a4600ea7d7359a135391) |
 | `2026-12-19` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Refine queue UI behavior and styles | [`798a122`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/798a12280cdfa08cd4bcf037974c7ae01ad9f5ba) |
-| `2026-12-19` | 🔧 [**swiggy-order-otp-vercel**](https://github.com/Magraa/swiggy-order-otp-vercel) | Polish intake drawer, queue styles, and UI tests | [`b4e08b8`](https://github.com/Magraa/swiggy-order-otp-vercel/commit/b4e08b8de9f096cb84a4e5e730de63f837c482ef) |
 
-<sub>🔄 Auto-updated 2026-12-22 00:11 UTC via GitHub Actions.</sub>
+<sub>🔄 Auto-updated 2026-12-22 13:40 UTC via GitHub Actions.</sub>
 <!--LATEST_ACTIVITY:END-->
 
 <br/>
